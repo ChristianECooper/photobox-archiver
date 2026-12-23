@@ -1,0 +1,30 @@
+Photobox Archiver and Archive Guard
+Copyright (c) 2026 Christian Cooper and contributors. MIT licence (see LICENSE).
+
+Third-party software and specifications
+---------------------------------------
+
+Used by the application and bundled in installations (offline wheels and runtime):
+
+  Python (embeddable distribution)   PSF licence            https://www.python.org/
+  NumPy                              BSD-3-Clause           https://numpy.org/
+  Pillow                             MIT-CMU (HPND)         https://python-pillow.org/
+  tzdata                             Apache-2.0             https://github.com/python/tzdata
+  Playwright for Python              Apache-2.0             https://playwright.dev/python/
+  PyInstaller (build only)           GPL-2.0 with exception for the bootloader; see its licence
+
+Each wheel and the Python runtime keep their own licence files inside the installation folders.
+
+Specifications
+--------------
+
+  PAR2 2.0 (Parity Volume Set Specification 2.0) by Michael Nahas, Peter Clements, Paul Nettle and Ryan Gallagher.
+  Archive Guard's PAR2 code is an independent implementation written from the public specification.
+
+Test tooling (not part of the repository or releases unless noted)
+-----------------------------------------------------------------
+
+  par2cmdline-turbo 1.5.0 (https://github.com/animetosho/par2cmdline-turbo), GPL-2.0, derived from par2cmdline.
+  Used only to test interoperability. It is fetched separately and verified by checksum; it is not stored in this
+  repository. If you choose to keep its executable beside your archive as an emergency repair tool you must also
+  keep or link to its source code (GPL-2.0, section 3); the project page above provides it.

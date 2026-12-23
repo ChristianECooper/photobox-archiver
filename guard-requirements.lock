@@ -1,0 +1,8 @@
+# Archive Guard runtime dependencies, pinned with the SHA-256 of each wheel (pip install --require-hashes).
+# Python 3.11, Windows x64. Offline copies of these wheels live in every installation.
+numpy==2.4.6 \
+    --hash=sha256:1e254a00cdf42b1e4d5b3d68d33af63268d41340d8885df2ab6470f2e1500147
+pillow==13.0.0 \
+    --hash=sha256:d7710eb676e9bb68965cb045be0d333b4c0d7f9dfbaa7fbf121385b1588683d3
+tzdata==2026.6 \
+    --hash=sha256:0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec

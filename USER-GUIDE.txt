@@ -1,0 +1,45 @@
+PHOTOBOX ARCHIVER
+=================
+
+Saves every original photo from your own Photobox account to a folder on your computer,
+sorted into year and month folders, with a folder for each album.
+
+BEFORE YOU START
+- Windows 10 or 11 with Google Chrome or Microsoft Edge installed.
+- A folder (or external drive) with room for all your photos: allow about 3 MB per photo.
+- Your Photobox email and password. The password is only typed into Photobox's own sign-in
+  page and is not saved. If you would rather type it yourself, tick the box and the app
+  will wait for you to sign in in the browser window.
+
+HOW TO USE
+1. Unzip this folder anywhere (it does not have to be on a different drive from your photos).
+2. Double-click "Photobox Archiver.exe".
+3. Enter your email and password, choose the folder to save to, and press Start archiving.
+4. Leave it running. Never minimise the browser window the app uses: a minimised page stops
+   loading and downloads stall. By default the app keeps that window out of sight; if you
+   untick that option, cover the window with another one instead of minimising it.
+    A large account takes many hours (about 15 photos a minute).
+   You can Pause or Stop at any time and start again later; it carries on where it left off.
+
+WHAT YOU GET
+  Photos\<year>\<month>\      every original photo
+  Albums\<album name>\        a copy of each album's photos
+  _metadata\manifest.sha256   a fingerprint of every photo
+  _metadata\inventory.sqlite  the list of photos and albums (keep it with the photos)
+
+BACKUPS - PLEASE READ
+Protection (Archive Guard) repairs damaged files on a working drive. It does NOT protect against
+the whole drive being lost, stolen, burned or failing: the recovery data is on the same drive.
+Follow the 3-2-1 rule: keep 3 copies, on 2 different kinds of media, with 1 copy off-site
+(for example an external drive plus a cloud service). Copy the whole folder, including
+_metadata and _protection. To prove a copy is complete, press "Verify a backup" and choose
+the copy's folder, or run validate.bat inside it.
+
+IF SOMETHING GOES WRONG
+- The app waits and retries by itself when the page stalls, you are signed out, a disk is
+  nearly full, or a drive is unplugged. Reconnect the drive and it carries on.
+- If the page layout of Photobox changes, the app stops with a message rather than guessing.
+- A log is kept in %LOCALAPPDATA%\PhotoboxArchiver\archives\ (open it from the Start menu's Run box).
+
+The app only reads your account and saves files to the folder you chose. Use it only with an account
+you are entitled to use, and keep Photobox's terms of use in mind.
